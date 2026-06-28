@@ -1,11 +1,5 @@
 # AWS S3 File Upload Assignment
 
-## Student Details
-
-**Name:** Manas Arora
-
-**Course:** Cloud Computing Course
-
 ---
 
 ## Assignment Objective
